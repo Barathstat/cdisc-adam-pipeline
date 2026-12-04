@@ -2,3 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# targets cache (rebuilt by tar_make)
+_targets/
+
+# scratch files
+Rplots.pdf
+R_commands.R
